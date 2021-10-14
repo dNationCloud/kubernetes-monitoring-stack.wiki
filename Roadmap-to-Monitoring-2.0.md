@@ -2,7 +2,7 @@
   - investigate options of minimal deployment (without pvcs)
     - distributed loki
     - thanos ruler 
-  - options for deploying workload stack (without grafana, alertmanager...) and observer stack
+  - options for deploying workload stack (without grafana, alertmanager...) and observer stack separately
 
 - support of OpenShift
 - re-think templating logic ([issue](https://github.com/dNationCloud/kubernetes-monitoring/issues/82)) to avoid long configs
