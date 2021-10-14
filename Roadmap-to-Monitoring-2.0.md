@@ -5,4 +5,6 @@
   - options for deploying workload stack (without grafana, alertmanager...) and observer stack
 
 - support of OpenShift
+- re-think templating logic ([issue](https://github.com/dNationCloud/kubernetes-monitoring/issues/82)) to avoid long configs
 - create Changelog for 2.0 (generate maybe also for minor versions from commits)
+
