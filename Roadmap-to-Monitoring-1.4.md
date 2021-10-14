@@ -1,0 +1,4 @@
+- support of newest k8s versions
+  - scheduled pipeline for testing all supported versions
+  - create matrix of supported versions
+  - upgrade version of [kube-prometheus-stack](https://github.com/prometheus-community/helm-charts/tree/main/charts/kube-prometheus-stack) and all dependencies (also some of panels needs to be fixed)
