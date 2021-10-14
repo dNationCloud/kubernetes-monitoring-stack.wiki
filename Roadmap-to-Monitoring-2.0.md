@@ -1,0 +1,8 @@
+- support of multicluster monitoring with Thanos ([issue](https://github.com/dNationCloud/kubernetes-monitoring-stack/issues/10))
+  - investigate options of minimal deployment (without pvcs)
+    - distributed loki
+    - thanos ruler 
+  - options for deploying workload stack (without grafana, alertmanager...) and observer stack
+
+- support of OpenShift
+- create Changelog for 2.0 (generate maybe also for minor versions from commits)
